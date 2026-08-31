@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aura Session</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="window">
+  <div class="titlebar">
+    <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+    <div class="title">zsh — aura — 80×24</div>
+    <div class="spacer">
+      <button type="button" class="fs-btn" id="fsBtn" aria-label="Toggle fullscreen" title="Toggle fullscreen">
+        <svg id="fsIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3" />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="term">
+    <div class="cmdline"><span class="chev">❯</span> <span class="cmd">claude</span></div>
+
+    <div class="splash">
+      <span class="tag">Claude Code v2.1.231</span>
+      <div class="splash-grid">
+        <div class="splash-left">
+          <div class="mark"><span class="glyph">✻</span></div>
+          <div class="account">Sonnet 5 · Claude Pro · auramaxxer67@gmail.com's Organization</div>
+          <div class="cwd">/Users/mitocode</div>
+        </div>
+        <div class="divider"></div>
+        <div class="splash-right">
+          <h4>Tips for getting started</h4>
+          <p>Run /init to create a …</p>
+          <p>Note: You have launche…</p>
+          <div class="rule"></div>
+          <h4>What's new</h4>
+          <p>Fixed MCP OAuth sign-i…</p>
+          <p>Added server-supplied …</p>
+          <p class="more">/release-notes for more</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="toolcall"><span class="bullet">⏺</span> gesture.loop()</div>
+    <div class="result">
+      <span class="stem">⎿</span>
+      <div class="body">
+        <pre class="ascii" id="ascii"></pre>
+        <div class="caption" id="caption"></div>
+      </div>
+    </div>
+
+    <div class="status"><span class="glyph">✳</span> <span id="verb">Mewing</span>… (<span class="num" id="elapsed">0</span>s · ⚒ <span class="num" id="aura">0</span> aura · esc to interrupt)</div>
+
+    <div class="inputbox"><span class="gt">&gt;</span><span class="cursor">▍</span></div>
+    <div class="hints"><span>? for shortcuts</span><span>Sonnet 5</span></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
